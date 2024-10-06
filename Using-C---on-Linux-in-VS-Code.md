@@ -1,7 +1,7 @@
 To use C++ in the Ubuntu environment, I am sharing a link that explains the setup process in detail. If you encounter any issues, please let me know by creating an issue in this repository.
 
 
-### **2. Installing VSCode on Ubuntu**
+### **Installing VSCode on Ubuntu**
 
 To set up Visual Studio Code (VSCode) for C++ development on Ubuntu, follow the steps outlined in the official Visual Studio Code documentation.
 
